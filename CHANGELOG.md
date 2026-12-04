@@ -46,6 +46,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Rename ENERO Foundry [(#59)](https://github.com/OEOFoundry/OEOFoundry/pull/59)
 - Update principle numbers [(#65)](https://github.com/ENEROFoundry/ENEROFoundry/pull/65)
 - Enhance principle Versioning with Release [(#65)](https://github.com/ENEROFoundry/ENEROFoundry/pull/65)
+- Update the traffic light system for ontology evaluation [(#76)](https://github.com/ENEROFoundry/ENEROFoundry/pull/76)
+- Update the issue template links [(#76)](https://github.com/ENEROFoundry/ENEROFoundry/pull/76)
 
 ### Removed
 

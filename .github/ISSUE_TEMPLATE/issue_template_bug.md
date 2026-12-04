@@ -1,15 +1,17 @@
 ---
-name: Bug Issue
-about: For bugs and errors
-title: Your title should make sense if said after "The issue is <your issue title>"
+name: Bug Report
+about: Bugs and errors
+description: Report something that does not work as documented or expected.
+title: The title should complete the sentence "Problem <your issue title>"
 labels: ["status: active :construction:", "type: bug :bug:"]
+type: Bug
 assignees: ""
 ---
 
 ## Description of the issue
 
-Describe the problem in as much detail as possible.
-Focus on the expected and current behavior.
+Please search existing issues before opening a new one.
+Describe the problem in a few sentences.
 If necessary, create a screenshot and insert below.
 
 ## Steps to Reproduce
