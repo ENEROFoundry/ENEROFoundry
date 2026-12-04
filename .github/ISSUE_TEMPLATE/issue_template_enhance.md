@@ -1,14 +1,17 @@
 ---
 name: Enhance Issue
 about: For enhancements or improvements
-title: Your title should make sense if said after "The issue is <your issue title>"
+description: Improve something that already exists (behaviour, usability, performance, structure).
+title: The title should complete the sentence "Closing this issue will <your issue title>"
 labels: ["status: active :construction:", "type: enhancement :gear:"]
+type: Enhancement
 assignees: ""
 ---
 
 ## Description of the issue
 
 Describe the problem in as much detail as possible.
+What exists today and what is the limitation?
 
 ## Ideas of solution
 
