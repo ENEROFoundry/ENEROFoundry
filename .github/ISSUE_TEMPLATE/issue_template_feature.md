@@ -1,14 +1,17 @@
 ---
-name: Feature Issue
+name: Feature Request
 about: For new ideas, developments and features
-title: Your title should make sense if said after "The issue is <your issue title>"
+description: Propose new functionality that does not exist yet.
+title: The title should complete the sentence "Closing this issue will <your issue title>"
 labels: ["status: active :construction:", "type: feature :hammer_and_wrench:"]
+type: Feature
 assignees: ""
 ---
 
 ## Description of the issue
 
-Describe the problem in as much detail as possible.
+Which need does the feature address? 
+Describe the situation, not the solution.
 
 ## Ideas of solution
 
